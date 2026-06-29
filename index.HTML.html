@@ -3,150 +3,130 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gym Supplement</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>ProfitPilot Trading Bot</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <!-- Header Section -->
-    <header class="header">
-        <nav class="navbar">
-            <div class="logo">
-                <h1>shree supliment</h1> <!-- shreey -->
-            </div>
+    <header class="site-header" id="home">
+        <nav class="navbar" aria-label="Primary navigation">
+            <a class="logo" href="#home">ProfitPilot</a>
             <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#products">Products</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#testimonials">Testimonials</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#strategy">Strategy</a></li>
+                <li><a href="#simulator">Simulator</a></li>
+                <li><a href="#risk">Risk</a></li>
             </ul>
-            <button class="cta-button">Shop Now</button>
+            <a class="cta-button" href="#simulator">Try Demo</a>
         </nav>
-        
-        <!-- Hero Section -->
-        <div class="hero">
-            <div class="hero-text">
-                <h2>Unleash Your Potential</h2>
-                <p>Fuel your workout with our premium gym supplements.</p>
-                <a href="#shop" class="cta-button">Shop Now</a>
+
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">Automated trading framework</p>
+                <h1>Build disciplined trades around a 75% profit target.</h1>
+                <p>
+                    ProfitPilot is a front-end concept for a rule-based trading bot that combines trend filters,
+                    risk limits, and a transparent simulator. No bot can guarantee profits, but a clear plan helps
+                    remove emotion from every entry and exit.
+                </p>
+                <div class="hero-actions">
+                    <a class="cta-button" href="#strategy">View Strategy</a>
+                    <a class="secondary-button" href="#risk">Read Risk Rules</a>
+                </div>
             </div>
-        </div>
+            <div class="bot-card" aria-label="Trading bot status card">
+                <div class="status-row">
+                    <span>Bot Status</span>
+                    <strong class="online">Live Demo</strong>
+                </div>
+                <div class="profit-meter">
+                    <span>Target Progress</span>
+                    <strong>75%</strong>
+                    <div class="meter"><span></span></div>
+                </div>
+                <ul class="metrics">
+                    <li><span>Max risk/trade</span><strong>1.5%</strong></li>
+                    <li><span>Stop loss</span><strong>Enabled</strong></li>
+                    <li><span>Mode</span><strong>Paper</strong></li>
+                </ul>
+            </div>
+        </section>
     </header>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gym Supplement</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
 
-    <!-- Product Showcase Section -->
-    <section id="products" class="product-showcase">
-        <div class="container">
-            <h2>Our Best-Selling Supplements</h2>
-            <div class="product-cards">
-                <!-- Product Card 1 -->
-                <div class="product-card">
-                    <img src="images (4) (5) (2).jpeg" alt="Product 1">
-                    <h3>Protein Powder</h3>
-                    <p>Fuel your muscles with our premium protein blend. Perfect for post-workout recovery.</p>
-                    <span>$29.99</span>
-                    <a href="#shop" class="cta-button">Buy Now</a>
-                </div>
-                <!-- Product Card 2 -->
-                <div class="product-card">
-                    <img src="download (2).jpeg" alt="Product 2">
-                    <h3>Pre-Workout</h3>
-                    <p>Boost your energy and focus with our powerful pre-workout formula.</p>
-                    <span>$19.99</span>
-                    <a href="#shop" class="cta-button">Buy Now</a>
-                </div>
-                <!-- Product Card 3 -->
-                <div class="product-card">
-                    <img src="images (4) (5) (1).jpeg" alt="Product 3">
-                    <h3>BCAAs</h3>
-                    <p>Help your muscles recover faster with our Branched-Chain Amino Acids supplement.</p>
-                    <span>$24.99</span>
-                    <a href="#shop" class="cta-button">Buy Now</a>
-                </div>
+    <main>
+        <section class="section" id="features">
+            <p class="eyebrow">Core features</p>
+            <h2>Everything a safer trading bot concept needs</h2>
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <h3>Rule-based entries</h3>
+                    <p>Uses moving-average alignment and momentum confirmation before opening a simulated trade.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Risk-first sizing</h3>
+                    <p>Position size is calculated from available capital, stop-loss distance, and a fixed risk cap.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Profit target planning</h3>
+                    <p>Displays a 75% target as a goal, not a guarantee, with alerts for partial exits and trailing stops.</p>
+                </article>
             </div>
-        </div><!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Customer Testimonials</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-    <!-- Social Proof / Customer Testimonials Section -->
-    <section class="testimonials-section">
-        <div class="container">
-            <h2 class="section-title">What Our Customers Are Saying</h2>
+        </section>
 
-            <div class="testimonials-carousel">
-                <div class="testimonial-card">
-                    <img src="customer1.jpg" alt="Customer 1" class="testimonial-image">
-                    <p class="testimonial-text">"This supplement changed my workout game! I have more energy and recover faster. Highly recommend!"</p>
-                    <p class="testimonial-author">- John Doe</p>
-                    <p class="testimonial-job">Personal Trainer</p>
-                </div>
-
-                <div class="testimonial-card">
-                    <img src="customer2.jpg" alt="Customer 2" class="testimonial-image">
-                    <p class="testimonial-text">"I’ve tried many products before, but this is the first one that truly delivered. I feel stronger and more focused!"</p>
-                    <p class="testimonial-author">- Jane Smith</p>
-                    <p class="testimonial-job">Fitness Enthusiast</p>
-                </div>
-
-                <div class="testimonial-card">
-                    <img src="customer3.jpg" alt="Customer 3" class="testimonial-image">
-                    <p class="testimonial-text">"I love the taste and how quickly I feel the effects. This product is a game changer!"</p>
-                    <p class="testimonial-author">- Michael Lee</p>
-                    <p class="testimonial-job">Gym Owner</p>
-                </div>
+        <section class="section strategy" id="strategy">
+            <div>
+                <p class="eyebrow">Strategy blueprint</p>
+                <h2>Simple logic you can connect to a real exchange API later</h2>
+                <ol class="strategy-list">
+                    <li>Confirm the market is above the 50-period and 200-period moving averages.</li>
+                    <li>Open a paper trade only when momentum and volume both confirm the trend.</li>
+                    <li>Place a stop loss immediately and never risk more than the configured percentage.</li>
+                    <li>Scale out profits as the trade approaches the 75% target and trail the remainder.</li>
+                </ol>
             </div>
-        </div>
-    </section>
-</body>
-</html>
+            <pre class="code-card"><code>if trend == "bullish" and momentum &gt; 60:
+    risk = account_balance * 0.015
+    stop_loss = entry_price * 0.94
+    target = entry_price * 1.75
+    place_paper_trade(risk, stop_loss, target)</code></pre>
+        </section>
 
-    </section><footer class="footer">
-  <div class="footer-container">
-    <div class="footer-links">
-      <h4>Quick Links</h4>
-      <ul>
-        <li><a href="#">About Us</a></li>
-        <li><a href="">Contact Us</a></li>
-        <li><a href="#">Privacy Policy</a></li>
-        <li><a href="#">Terms of Service</a></li>
-      </ul>
-    </div>
-    <div class="footer-social">
-      <h4>Follow Us</h4>
-      <ul>
-        <li><a href="#3.png"><i class="fab fa-facebook-f"></i></a></li>
-        <li><a href="#2.png"><i class="fab fa-twitter"></i></a></li>
-        <li><a href="#1.png"><i class="fab fa-instagram"></i></a></li>
-        <li><a href="#5.png"><i class="fab fa-youtube"></i></a></li>
-      </ul>
-    </div>
-    <div class="footer-newsletter">
-      <h4>Newsletter</h4>
-      <form>
-        <input type="email" placeholder="Enter your email" />
-        <button type="submit">Subscribe</button>
-      </form>
-    </div>
-  </div>
-</footer>
+        <section class="section simulator" id="simulator">
+            <p class="eyebrow">Paper simulator</p>
+            <h2>Estimate a 75% target before risking capital</h2>
+            <form class="simulator-card">
+                <label>
+                    Starting capital
+                    <input type="number" value="1000" min="1" aria-label="Starting capital">
+                </label>
+                <label>
+                    Profit target
+                    <input type="text" value="75%" aria-label="Profit target" readonly>
+                </label>
+                <label>
+                    Risk per trade
+                    <input type="text" value="1.5%" aria-label="Risk per trade" readonly>
+                </label>
+                <div class="result-box">
+                    <span>Target account value</span>
+                    <strong>$1,750</strong>
+                </div>
+                <button type="button">Run Paper Backtest</button>
+            </form>
+        </section>
 
+        <section class="section risk" id="risk">
+            <p class="eyebrow">Important disclaimer</p>
+            <h2>No trading system can promise 75% profit.</h2>
+            <p>
+                This page is an educational bot concept and paper-trading interface. Real markets involve volatility,
+                slippage, fees, outages, and losses. Test thoroughly, use small position sizes, and consult a licensed
+                financial professional before trading with real money.
+            </p>
+        </section>
+    </main>
 
-</body>
-</html>
-
+    <footer class="footer">
+        <p>© 2026 ProfitPilot. Educational paper-trading concept only.</p>
+    </footer>
 </body>
 </html>
